@@ -24,8 +24,9 @@ struct Paul {
 
     // interests
     std::vector<std::string> into = {
-        "theoretical CS",
-        "competitive programming",
+        "Theoretical CS",
+        "Competitive programming",
+        "Backend Development",
         "AI / ML",
         "Robotics"
     };
