@@ -19,8 +19,8 @@ struct Paul {
     // academics
     std::string  degree         = "B.Tech, Computer Science and Engineering";
     std::string  institute      = "NIT Calicut";
-    int sem                     = 5;
-    float cgpa                  = 9.66;   
+    int sem                     = 6;
+    float cgpa                  = 9.54;   
 
     // interests
     std::vector<std::string> into = {
